@@ -8,7 +8,6 @@ Theft Auto: San Andreas 1.0 and higher servers. It is open source, and a prebuil
 binary for Windows is available.
 
 **It must be on different WIKI-PAGES**
-- [License](#license)
 - [Compatibility](#compatibility)
 - [Extra features](#extra-features)
 - [Installation](#installation)
@@ -16,16 +15,7 @@ binary for Windows is available.
 
 ## License
 
-*amx* is free and open source. You are allowed to use and modify it free
-of charge in any way you please.
-
-You are allowed to redistribute (modified) versions of *amx*, provided
-that you:
-
-- do not charge for them,
-- keep the original credits and licence intact,
-- clearly list any modifications you made, and
-- do not present them as an official version.
+This module is licensed under the zlib License. See the [LICENSE](https://github.com/multitheftauto/amx/blob/develop/LICENSE) file for the full license text.
 
 ## Compatibility
 
