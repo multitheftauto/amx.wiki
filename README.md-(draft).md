@@ -13,10 +13,6 @@ binary for Windows is available.
 - [Installation](#installation)
 - [Author and thanks](#credits)
 
-## License
-
-This module is licensed under the zlib License. See the [LICENSE](https://github.com/multitheftauto/amx/blob/develop/LICENSE) file for the full license text.
-
 ## Compatibility
 
 Compatibility is quite high:
