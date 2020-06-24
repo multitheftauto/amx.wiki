@@ -3,7 +3,7 @@
 ## Introduction
 
 *amx* is a software package that allows the execution of unmodified San
-Andreas: MultiPlayer ~~0.2.2~~ 0.3.7 gamemodes, filterscripts and plugins on Multi
+Andreas: Multiplayer 0.3.7 gamemodes, filterscripts and plugins on Multi
 Theft Auto: San Andreas 1.0 and higher servers. It is open source, and a prebuilt
 binary for Windows is available.
 
@@ -21,23 +21,16 @@ Compatibility is quite high:
   implemented.
 - **Database** functions (`db_*`) are implemented.
 - SA-MP server **plugins** work unmodified.
-- ~~SA-MP style **rcon** commands are available from the server console
-  and the ingame console.~~
+- SA-MP style **rcon** commands are available from the server console
+  and the ingame console.
 
-~~See [Limitations](#limitations) for a list of features that are
-currently missing.~~
+See [issues](https://github.com/multitheftauto/amx/issues?q=is%3Aissue+is%3Aopen+label%3Acompatibility) for a list of features that are
+currently missing.
 
 ## Extra features
 
 Apart from being compatible, *amx* also offers a number of extra
 features:
-
-- **Scriptfiles** of a gamemode can not only be placed in a central
-  folder like in SA-MP, they will also be detected when placed **in
-  the gamemode's folder**. This means that files of different
-  gamemodes are kept apart and can no longer conflict: you can have
-  several gamemodes that use the same file names, and be assured they
-  won't overwrite each other's files.
 
 - **New native scripting functions** (add it later)
 - In addition to these new native functions, gamemodes run in *amx*
@@ -62,17 +55,4 @@ features:
 
 ## Credits
 
-*amx* was developed by arc\_. Special thanks go out to:
-
-- Everyone who tested or participated in group tests during
-  development, especially **MeKorea** who quite literally tried out
-  every mode and filterscript he could find. His testing brought a
-  large number of minor and not so minor flaws to light which could
-  then be fixed.
-
-- **The MTA team**, for providing such a tremendous platform to
-  develop on. Thanks to MTA I got to know the amazingly fast yet
-  powerful scripting language Lua, and got a good bunch of C++
-  practice as well.
-
-- [PUT IT HERE](https://github.com/multitheftauto/amx/graphs/contributors)
+*amx* was developed by arc\_. Special thanks go out to all [contributors](https://github.com/multitheftauto/amx/graphs/contributors).
