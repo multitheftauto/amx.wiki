@@ -9,6 +9,9 @@ out below.
 
 Extract the "mods" folder into your MTA "server" directory.
 
+**Pay attention**, we suggest to put all resources into `[amx]` category.
+But if you use `scriptfiles` and `plugins` put it into `MTASERVER\mods\deathmatch\resources\amx\scriptfiles` and `MTASERVER\mods\deathmatch\resources\amx\plugins`
+
 ### Configuration
 
 - Open server/mods/deathmatch/mtaserver.conf in a text editor. Add the
@@ -39,15 +42,8 @@ Extract the "mods" folder into your MTA "server" directory.
   Run `aclrequest list amx` to see what ACL rights are needed, and if
   you are happy with the request, type `aclrequest allow amx all`.
 
-### Finishing up
 
-- If you are planning to compile Pawn scripts that use the new native
-  functions provided by *amx*, place a_amx.inc in your Pawno
-  "include" directory.
-
-- You are done!
-
-## Running gamemodes and filterscripts
+### Running gamemodes and filterscripts
 
 Before you can run sa-mp modes or filterscripts, you need to start the
 *amx* resource. Type this command in the server console or as admin in
@@ -74,3 +70,11 @@ time, the number of running filterscripts is unlimited.
 
 Go ahead and try starting the example gamemode (amx-test) and
 filterscript (amx-fs-test).
+
+### Finishing up
+
+- If you are planning to compile Pawn scripts that use the new native
+  functions provided by *amx*, place a_amx.inc in your Pawno
+  "include" directory.
+
+- You are done!
