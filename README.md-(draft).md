@@ -50,4 +50,7 @@ features:
 
 ## Credits
 
-*amx* was developed by arc\_. Special thanks go out to all [contributors](https://github.com/multitheftauto/amx/graphs/contributors).
+*amx* was developed by arc_. Special thanks go out to all [contributors](https://github.com/multitheftauto/amx/graphs/contributors).
+
+Additional thanks to everyone who tested or participated in group tests during	
+the initial development (~INSERT_YEAR_HERE), particularly **MeKorea**.
