@@ -78,3 +78,9 @@ filterscript (amx-fs-test).
   "include" directory.
 
 - You are done!
+
+### Known problems
+
+- **The module does not start.** It can depends on [#55](https://github.com/multitheftauto/amx/issues/55). You should download sqlite3.dll (you can find it in the issue) and put it into `mods\deathmatch\`
+
+- **There is only one hardcoded path for `scriptfiles` and `plugin`.** If you need to work with `scriptfiles` and `plugin` put them into `\mods\deathmatch\resources\amx\`
