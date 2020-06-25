@@ -39,16 +39,6 @@ Extract the "mods" folder into your MTA "server" directory.
   Run `aclrequest list amx` to see what ACL rights are needed, and if
   you are happy with the request, type `aclrequest allow amx all`.
 
-  The following rights are used for the following purposes:
-
-  - `general.ModifyOtherObjects`: to access files of `amx-*`
-    resources
-  - `function.startResource`  \
-    `function.stopResource`  \
-    `function.restartResource`:
-      - to automatically (re)start filterscripts when `amx` starts
-      - for rcon
-
 ### Finishing up
 
 - If you are planning to compile Pawn scripts that use the new native
