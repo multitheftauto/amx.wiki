@@ -10,7 +10,7 @@ binary for Windows is available.
 **It must be on different WIKI-PAGES**
 - [Compatibility](#compatibility)
 - [Extra features](#extra-features)
-- [Installation](#installation)
+- [Installation](https://github.com/multitheftauto/amx/wiki/INSTALLATION)
 - [Author and thanks](#credits)
 
 ## Compatibility
@@ -47,11 +47,6 @@ features:
 
 - You can **load plugins dynamically**, while the server is running.
   Use the `loadplugin` console command for this.
-
-## Installation
-
-**INSTALLING AND PORTING FROM SAMP NEED TO WRITE FROM START**
-**BTW PORTING DON'T WORK. WE CAN DELETE IT**
 
 ## Credits
 
