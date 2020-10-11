@@ -7,10 +7,9 @@ Andreas: Multiplayer 0.3.7 gamemodes, filterscripts and plugins on Multi
 Theft Auto: San Andreas 1.6 and higher servers. It is open source, and [**a prebuilt
 binary for Windows is available for testing purposes right now**](https://github.com/multitheftauto/amx/releases).
 
-- [Compatibility](#compatibility)
-- [Extra features](#extra-features)
-- [Installation](https://github.com/multitheftauto/amx/wiki/INSTALLATION)
-- [Author and thanks](#credits)
+## Installation
+
+The installation guide [available here.](https://github.com/multitheftauto/amx/wiki/INSTALLATION.md)
 
 ## Compatibility
 
