@@ -8,7 +8,6 @@ Theft Auto: San Andreas 1.6 and higher servers. It is open source, and [**a preb
 binary for Windows is available.
 binary for Windows is available for testing purposes right now**](https://github.com/multitheftauto/amx/releases).
 
-**It must be on different WIKI-PAGES**
 - [Compatibility](#compatibility)
 - [Extra features](#extra-features)
 - [Installation](https://github.com/multitheftauto/amx/wiki/INSTALLATION)
