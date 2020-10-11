@@ -4,8 +4,9 @@
 
 *amx* is a software package that allows the execution of unmodified San
 Andreas: Multiplayer 0.3.7 gamemodes, filterscripts and plugins on Multi
-Theft Auto: San Andreas 1.6 and higher servers. It is open source, and a prebuilt
+Theft Auto: San Andreas 1.6 and higher servers. It is open source, and a[**a prebuilt
 binary for Windows is available.
+binary for Windows is available for testing purposes right now**](https://github.com/multitheftauto/amx/releases).
 
 **It must be on different WIKI-PAGES**
 - [Compatibility](#compatibility)
@@ -32,7 +33,7 @@ currently missing.
 Apart from being compatible, *amx* also offers a number of extra
 features:
 
-- **New native scripting functions** (add it later)
+- **New native scripting functions** (You can check it [here](https://github.com/multitheftauto/amx/blob/develop/amx/server/natives/a_mta.lua))
 - In addition to these new native functions, gamemodes run in *amx*
   can also **call Lua scripts**. Lua scripts can in turn call public
   Pawn functions.
@@ -52,5 +53,4 @@ features:
 
 *amx* was developed by arc_. Special thanks go out to all [contributors](https://github.com/multitheftauto/amx/graphs/contributors).
 
-Additional thanks to everyone who tested or participated in group tests during	
-the initial development (~INSERT_YEAR_HERE), particularly **MeKorea**.
+Additional thanks to everyone who tested or participated in group tests during the initial development, particularly **MeKorea**.
