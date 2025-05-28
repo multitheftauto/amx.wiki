@@ -44,9 +44,8 @@ features:
   functions to concatenate strings, you can simply do `str1 = str2 ..
   str3` in Lua.
 
-- You can **load plugins dynamically**, while the server is running.
+- You can **load plugins dynamically**, while the server is running. Use the `loadplugin` console command for this.
 - There is no hard-coded max filterscript count, the number of running **filterscripts** is **unlimited**.
-  Use the `loadplugin` console command for this.
 
 ## Credits
 
