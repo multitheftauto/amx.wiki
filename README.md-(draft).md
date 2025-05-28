@@ -18,7 +18,8 @@ Compatibility is quite high:
 - Almost all SA-MP **scripting functions** and **callbacks** are
   implemented.
 - **Database** functions (`db_*`) are implemented.
-- SA-MP server **plugins** work unmodified.
+- **HTTP** function is implemented and properly works with HTTPS requests.
+- SA-MP server **plugins** work unmodified, if they don't use memory hacking.
 - SA-MP style **rcon** commands are available from the server console
   and the ingame console.
 
@@ -44,6 +45,7 @@ features:
   str3` in Lua.
 
 - You can **load plugins dynamically**, while the server is running.
+- There is no hard-coded max filterscript count, the number of running **filterscripts** is **unlimited**.
   Use the `loadplugin` console command for this.
 
 ## Credits
