@@ -2,7 +2,7 @@
 ## Installation
 
 *amx* consists of a binary server module (.dll/.so) and a Lua resource.
-It will only run on MTA:SA 1.0 and later. Installation steps are lined
+It will only run on MTA:SA 1.6 and later. Installation steps are lined
 out below.
 
 ### Extracting
