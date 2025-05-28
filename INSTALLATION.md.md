@@ -7,7 +7,14 @@ out below.
 
 ### Extracting
 
-Extract the "mods" folder into your MTA "server" directory.
+- All needed binary files are in the archive provided on Releases
+  page. Unpack amx.zip and extract the `mods` folder into your MTA
+  `server` directory.
+
+- `amx` folder located in mods/deathmatch/resources is a place for the
+  mentioned Lua resources. It will be empty at this point, so you need
+  to copy all the latest files of `amx` folder from this repository
+  into your `amx` folder.
 
 **Pay attention**, we suggest to put all resources into `[amx]` category.
 But if you use `scriptfiles` and `plugins` put it into `MTASERVER\mods\deathmatch\resources\amx\scriptfiles` and `MTASERVER\mods\deathmatch\resources\amx\plugins`
