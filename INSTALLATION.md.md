@@ -65,7 +65,7 @@ Go ahead and try starting the example gamemode (amx-test) and filterscript (amx-
 
 ### Known problems
 
-- **The module does not start.** It can depend on `sqlite3.dll` (you can find it on the releases page and put it into `mods/deathmatch/`).
+- **The module does not start.** It can depend on sqlite3.dll (you can find it on the releases page and put it into `mods/deathmatch/`).
 
 - **There is only one hardcoded path for `scriptfiles` and `plugins`.** If you need to work with `scriptfiles` and `plugins`, put them into `mods/deathmatch/resources/amx/`.
 
