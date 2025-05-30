@@ -8,7 +8,7 @@
 
 - `amx` folder located in mods/deathmatch/resources is a place for the mentioned Lua resources. It will be empty at this point, so you need to copy all the latest files of `amx` folder from this repository into your `amx` folder.
 
-**Pay attention**, we suggest to put all resources into `[amx]` category. But if you use `scriptfiles` and `plugins` put it into `MTA San Andreas\server\mods\deathmatch\resources\amx\scriptfiles` and `MTA San Andreas\server\mods\deathmatch\resources\amx\plugins`.
+**Pay attention**, we suggest to put all resources into `[amx]` category. But if you use `scriptfiles` and `plugins`, put it into `\mods\deathmatch\resources\amx\scriptfiles` and `\mods\deathmatch\resources\amx\plugins`.
 
 ### Configuration
 
@@ -65,6 +65,8 @@ Go ahead and try starting the example gamemode (amx-test) and filterscript (amx-
 
 ### Known problems
 
-- **The module does not start.** It can depends on [#55](https://github.com/multitheftauto/amx/issues/55). You should download sqlite3.dll (you can find it in the issue) and put it into `mods\deathmatch\`.
+- **The module does not start.** It can depend on sqlite3.dll (you can find it in the releases) and put it into `mods\deathmatch\`.
 
-- **There is only one hardcoded path for `scriptfiles` and `plugin`.** If you need to work with `scriptfiles` and `plugin` put them into `\mods\deathmatch\resources\amx\`.
+- **There is only one hardcoded path for `scriptfiles` and `plugin`.** If you need to work with `scriptfiles` and `plugin`, put them into `\mods\deathmatch\resources\amx\`.
+
+- You need exactly x86 (32-bit) MTA server for Windows to be able to use the current module build.
