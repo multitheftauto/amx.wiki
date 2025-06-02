@@ -36,6 +36,10 @@ Apart from being compatible, *amx* also offers a number of extra features:
 
 The cross-language interaction guide [available here](INTERACTION.md).
 
+## Limitations
+
+See the current list of limitations [here](LIMITATIONS.md).
+
 ## Credits
 
 *amx* was developed by arc_. Special thanks go out to all [contributors](../graphs/contributors).
