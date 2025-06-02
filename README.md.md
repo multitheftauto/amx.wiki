@@ -22,7 +22,7 @@ Compatibility is quite high:
 
 Apart from being compatible, *amx* also offers a number of extra features:
 
-- **New native scripting functions** (you can check it [here](../blob/develop/amx/server/natives/a_mta.lua)).
+- **New native scripting functions** (you can check it [here](../blob/develop/amx-test/pawno/include/a_amx.inc)).
 - In addition to these new native functions, gamemodes run in *amx* can also **call Lua scripts**. Lua scripts can in turn call public Pawn functions.
 
   Using Lua not only gives you access to the wide range of MTA functions that offer a lot of functionality that SA-MP doesn't have, but also allows you to write code in a much more comfortable and efficient fashion than Pawn. For example, while Pawn is a subset of C and requires you to create a temporary buffer and call one or more functions to concatenate strings, you can simply do `str1 = str2 .. str3` in Lua.
