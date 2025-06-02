@@ -37,7 +37,7 @@ The cross-language interaction guide [available here](INTERACTION.md).
 ## Limitations
 
 - See [issues](../issues?q=is%3Aissue+is%3Aopen+label%3Acompatibility) for a list of features that are currently missing.
-- Check the current list of already documented limitations [here](LIMITATIONS.md).
+- Check the current list of already documented limitations on [this page](LIMITATIONS.md).
 
 ## Credits
 
