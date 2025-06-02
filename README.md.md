@@ -32,6 +32,10 @@ Apart from being compatible, *amx* also offers a number of extra features:
 - You can **load plugins dynamically**, while the server is running. Use the `loadplugin` console command for this.
 - There is no hard-coded max filterscript count, the number of running **filterscripts** is **unlimited**.
 
+## Pawn-Lua interaction
+
+The cross-language interaction guide [available here](INTERACTION.md).
+
 ## Credits
 
 *amx* was developed by arc_. Special thanks go out to all [contributors](../graphs/contributors).
