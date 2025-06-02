@@ -10,28 +10,17 @@ The following functions will require certain resources installed to have effect 
 
 The following features are currently not implemented and will have no effect when used:
 - **NPC related functions**
-  - ConnectNPC
-  - IsPlayerNPC
   - StartRecordingPlayerData
   - StopRecordingPlayerData
 - **Object material and text**
   - SetObjectMaterial
-  - SetPlayerObjectMaterial
   - SetObjectMaterialText
-  - SetPlayerObjectMaterialText
 - **TextDraw preview**
   - TextDrawSetPreviewModel
-  - PlayerTextDrawSetPreviewModel
   - TextDrawSetPreviewRot
-  - PlayerTextDrawSetPreviewRot
   - TextDrawSetPreviewVehCol
-  - PlayerTextDrawSetPreviewVehCol
 - **Camera target functions**
   - EnablePlayerCameraTarget
-  - GetPlayerCameraTargetPlayer
-  - GetPlayerCameraTargetVehicle
-  - GetPlayerCameraTargetObject
-  - GetPlayerCameraTargetActor
 - **Stunt bonus functionality**
   - EnableStuntBonusForAll
   - EnableStuntBonusForPlayer
