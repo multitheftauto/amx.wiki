@@ -8,7 +8,7 @@ The following functions will require certain resources installed to have effect 
 - **SendDeathMessage**
   - invoke graphical death messages from "killmessages" resource)
 
-The following features are currently not implemented and will have no effect when called:
+The following features are currently not implemented and will have no effect when used:
 - **NPC related functions**
   - ConnectNPC
   - IsPlayerNPC
