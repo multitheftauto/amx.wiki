@@ -9,11 +9,23 @@ The following functions will require certain resources installed to have effect 
   - invoke graphical death messages from "killmessages" resource)
 
 The following features are currently not implemented and will have no effect when called:
-- **All NPC related functions**
+- **NPC related functions**
   - ConnectNPC
   - IsPlayerNPC
   - StartRecordingPlayerData
   - StopRecordingPlayerData
+- **Object material and text**
+  - SetObjectMaterial
+  - SetPlayerObjectMaterial
+  - SetObjectMaterialText
+  - SetPlayerObjectMaterialText
+- **TextDraw preview**
+  - TextDrawSetPreviewModel
+  - PlayerTextDrawSetPreviewModel
+  - TextDrawSetPreviewRot
+  - PlayerTextDrawSetPreviewRot
+  - TextDrawSetPreviewVehCol
+  - PlayerTextDrawSetPreviewVehCol
 - **Camera target functions**
   - EnablePlayerCameraTarget
   - GetPlayerCameraTargetPlayer
@@ -23,12 +35,3 @@ The following features are currently not implemented and will have no effect whe
 - **Stunt bonus functionality**
   - EnableStuntBonusForAll
   - EnableStuntBonusForPlayer
-- **EnableTirePopping**
-  - tire popping is always on
-- **Object material and text**
-  - SetObjectMaterial
-  - SetObjectMaterialText
-- **TextDraw preview**
-  - TextDrawSetPreviewModel
-  - TextDrawSetPreviewRot
-  - TextDrawSetPreviewVehCol
