@@ -1,6 +1,7 @@
 Welcome to the amx wiki!
 
 Navigation of available pages:
-- [README](README.md)
-- [INSTALLATION](INSTALLATION.md)
-- [INTERACTION](INTERACTION.md)
+- [Main page](README.md)
+- [Installation](INSTALLATION.md)
+- [Pawn-Lua interaction](INTERACTION.md)
+- [Limitations](LIMITATIONS.md)
