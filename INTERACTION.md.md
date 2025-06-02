@@ -36,5 +36,7 @@ To make an argument be passed by reference, modifications in both the Lua functi
 Some limitations apply to cross-language calling.
 
 - Only scalar values (numbers, players, vehicles...) and strings can be passed as arguments; Pawn arrays and Lua tables are not supported.
+
 - Functions can only return scalar values (no strings or other arrays).
+
 - As stated in the previous section, by-reference arguments can only be passed from Pawn to Lua, not from Lua to Pawn.
