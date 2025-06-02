@@ -43,4 +43,4 @@ The cross-language interaction guide [available here](INTERACTION.md).
 
 *amx* was developed by arc_. Special thanks go out to all [contributors](../graphs/contributors).
 
-Additional thanks to everyone who tested or participated in group tests during the initial development, particularly **MeKorea**.
+Additional thanks to everyone who tested or participated in group tests during the initial development.
