@@ -18,8 +18,6 @@ Compatibility is quite high:
 - SA-MP server **plugins** work unmodified, if they don't use memory hacking.
 - SA-MP style **rcon** commands are available from the server console and the ingame console.
 
-See [issues](../issues?q=is%3Aissue+is%3Aopen+label%3Acompatibility) for a list of features that are currently missing.
-
 ## Extra features
 
 Apart from being compatible, *amx* also offers a number of extra features:
@@ -38,7 +36,8 @@ The cross-language interaction guide [available here](INTERACTION.md).
 
 ## Limitations
 
-See the current list of limitations [here](LIMITATIONS.md).
+- See [issues](../issues?q=is%3Aissue+is%3Aopen+label%3Acompatibility) for a list of features that are currently missing.
+- Check the current list of already documented limitations [here](LIMITATIONS.md).
 
 ## Credits
 
