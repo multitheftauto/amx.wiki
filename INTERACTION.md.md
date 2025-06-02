@@ -17,13 +17,13 @@ Before you can call a function with **lua** or **pawn** you need to define its p
 | <kbd>c</kbd> | `color`          | <kbd>y</kbd> | `actor`          | <kbd>z</kbd> | `bot`            |
 | <kbd>t</kbd> | `team`           | <kbd>x</kbd> | `textdraw`       |              |                  |
 
-Pawn functions are registered with **amxRegisterPawnPrototypes**.
+Pawn functions are registered with **amxRegisterPawnPrototypes**:
 
 ```pawn
 native amxRegisterPawnPrototypes(const prototype[][]);
 ```
 
-Lua functions are registered with **amxRegisterLuaPrototypes**.
+Lua functions are registered with **amxRegisterLuaPrototypes**:
 
 ```lua
 bool amxRegisterLuaPrototypes(table prototypes)
