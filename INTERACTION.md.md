@@ -140,3 +140,13 @@ amxRegisterLuaPrototypes({
     ['b:getVehicleType'] = { 'v', '&i', 's' }
 })
 ```
+
+#### Sample output
+
+```
+lua> Test text from Pawn
+lua> 0
+pawn> Vehicle type: 415
+pawn> testfn: 1 0.8 Test string from Lua
+lua> arc_
+```
