@@ -35,13 +35,13 @@ See the syntax sections of the two registration functions for the precise syntax
 
 ### Calling other-language functions
 
-Use **lua** to call a Lua function from Pawn.
+Use **lua** to call a Lua function from Pawn:
 
 ```pawn
 native lua(const fnName[], {Float,_}:...);
 ```
 
-Use **pawn** to call a Pawn function from Lua.
+Use **pawn** to call a Pawn function from Lua:
 
 ```lua
 variant pawn(string fnName, ...)
