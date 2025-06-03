@@ -2,7 +2,8 @@
 
 ## Introduction
 
-*amx* is a software package that allows the execution of unmodified San Andreas: Multiplayer 0.3.7 gamemodes, filterscripts and plugins on Multi Theft Auto: San Andreas 1.6 and higher servers. It is open source, and [**a prebuilt binary for Windows is available for testing purposes right now**](../releases).
+*amx* is a software package that allows the execution of unmodified San Andreas: Multiplayer 0.3.7 gamemodes, filterscripts and plugins on Multi Theft Auto: San Andreas 1.6 and higher servers.
+It is open source, and [**a prebuilt binary for Windows is available for testing purposes right now**](../releases).
 
 ## Installation
 
@@ -22,10 +23,11 @@ Compatibility is quite high:
 
 Apart from being compatible, *amx* also offers a number of extra features:
 
-- **New native scripting functions** (you can check it [here](../blob/develop/amx-test/pawno/include/a_amx.inc)).
+- **New native scripting functions** (include [a\_amx.inc](../blob/develop/amx-test/pawno/include/a_amx.inc) to use them).
 - In addition to these new native functions, gamemodes run in *amx* can also **call Lua scripts**. Lua scripts can in turn call public Pawn functions.
 
-  Using Lua not only gives you access to the wide range of MTA functions that offer a lot of functionality that SA-MP doesn't have, but also allows you to write code in a much more comfortable and efficient fashion than Pawn. For example, while Pawn is a subset of C and requires you to create a temporary buffer and call one or more functions to concatenate strings, you can simply do `str1 = str2 .. str3` in Lua.
+  Using Lua not only gives you access to the wide range of MTA functions that offer a lot of functionality that SA-MP doesn't have, but also allows you to write code in a much more comfortable and efficient fashion than Pawn.
+  For example, while Pawn is a subset of C and requires you to create a temporary buffer and call one or more functions to concatenate strings, you can simply do `str1 = str2 .. str3` in Lua.
 
 - You can **load plugins dynamically**, while the server is running. Use the `loadplugin` console command for this.
 - There is no hard-coded max filterscript count, the number of running **filterscripts** is **unlimited**.
