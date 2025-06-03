@@ -6,7 +6,8 @@
 
 - All needed binary files are in the archive provided on Releases page. Unpack amx.zip and extract the `mods` folder into your MTA `server` directory.
 
-- `amx` folder located in mods/deathmatch/resources is a place for the mentioned Lua resources. It will be empty at this point, so you need to copy all the latest files of `amx` folder from this repository into your `amx` folder.
+- `amx` folder located in mods/deathmatch/resources is a place for the mentioned Lua resources.
+It will be empty at this point, so you need to copy all the latest files of `amx` folder from this repository into your `amx` folder.
 
 **Pay attention**, we suggest to put all resources into `[amx]` category. But if you use `scriptfiles` and `plugins`, put it into `mods/deathmatch/resources/amx/scriptfiles` and `mods/deathmatch/resources/amx/plugins`.
 
@@ -20,7 +21,8 @@
 
   (Use "king.so" on Linux systems). This will instruct the MTA server to load the module on startup.
 
-- At this point you can add the *amx* resource to the autostart list if you want. Doing this will allow you to use SA-MP style rcon commands in the server console as soon as the server is started.
+- At this point you can add the *amx* resource to the autostart list if you want.
+  Doing this will allow you to use SA-MP style rcon commands in the server console as soon as the server is started.
 
   ```xml
   <resource src="amx" startup="1" protected="0"/>
@@ -30,11 +32,9 @@
 
 - After starting the MTA server you should see the following output:
 
-  > Resource ‘amx’ requests some acl rights. Use the command
-  > ‘aclrequest list amx’
+  > Resource ‘amx’ requests some acl rights. Use the command ‘aclrequest list amx’
 
   Run `aclrequest list amx` to see what ACL rights are needed, and if you are happy with the request, type `aclrequest allow amx all`.
-
 
 ### Running gamemodes and filterscripts
 
