@@ -1,6 +1,7 @@
 ## Limitations
 
-Even though *amx* offers a high level of compatibility, not everything is perfect. Below is a list of limitations that may or may not be addressed in later versions of *amx* and Multi Theft Auto.
+Even though *amx* offers a high level of compatibility, not everything is perfect.
+Below is a list of limitations that may or may not be addressed in later versions of *amx* and Multi Theft Auto.
 
 The following functions will require certain resources installed to have effect when called:
 - **DisableInteriorEnterExits**
