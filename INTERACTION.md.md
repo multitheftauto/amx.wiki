@@ -94,7 +94,9 @@ public testfn(playerid, Float:f, str[])
 
 public OnGameModeInit()
 {
-    new vehicleid = CreateVehicle(415, 0.0, 0.0, 3.0, -90.0, 0, 1, 5000), vehicletype;
+    new
+        vehicleid = CreateVehicle(415, 0.0, 0.0, 3.0, -90.0, 0, 1, 5000),
+        vehicletype;
 
     // vehicletype is passed by reference
     new success = lua("getVehicleType", vehicleid, vehicletype, "Test text from Pawn");
