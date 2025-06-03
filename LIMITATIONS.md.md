@@ -12,6 +12,7 @@ The following functions will require certain resources installed to have effect 
 
 The following features are currently not implemented and will have no effect when used:
 
+- **Custom SA-MP objects**
 - **NPC related functions**
   - StartRecordingPlayerData
   - StopRecordingPlayerData
