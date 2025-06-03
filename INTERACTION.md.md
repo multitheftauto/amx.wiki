@@ -100,7 +100,7 @@ public OnGameModeInit()
 
     // vehicletype is passed by reference
     new success = lua("getVehicleType", vehicleid, vehicletype, "Test text from Pawn");
-    if(success) printf("pawn> Vehicle type: %d", vehicletype);
+    if (success) printf("pawn> Vehicle type: %d", vehicletype);
 
     SetGameModeText("Blank Script");
     AddPlayerClass(0, 1958.3783, 1343.1572, 15.3746, 269.1425, 0, 0, 0, 0, 0, 0);
