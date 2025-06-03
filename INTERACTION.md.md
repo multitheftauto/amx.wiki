@@ -134,7 +134,7 @@ end
 addEventHandler('onAMXStart', root,
     function()
         -- Note that we are calling pawn() from the onAMXStart event instead of in the main script body.
-        -- Calling it from the main body would fail as the Pawn functions have not yet been registered at that point.
+        -- Calling it from the main body would fail as the Pawn functions haven't yet been registered at that point.
         local player = pawn('testfn', getRandomPlayer(), 0.8, 'Test string from Lua')
         if player then
             print('lua> ' .. getClientName(player))
