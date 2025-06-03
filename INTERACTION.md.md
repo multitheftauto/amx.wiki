@@ -29,7 +29,8 @@ Lua functions are registered with **amxRegisterLuaPrototypes**:
 bool amxRegisterLuaPrototypes(table prototypes)
 ```
 
-Both functions associate a number of function names with their argument types and (optionally) return type. To specify a return type, prepend the function name with the type letter followed by a colon (:), for example: `f:testfn`. If you do not specify a return type (i.e. only specify the name, `testfn`), "i" will be assumed.
+Both functions associate a number of function names with their argument types and (optionally) return type.
+To specify a return type, prepend the function name with the type letter followed by a colon (:), for example: `f:testfn`. If you do not specify a return type (i.e. only specify the name, `testfn`), "i" will be assumed.
 
 See the syntax sections of the two registration functions for the precise syntax to use.
 
@@ -47,13 +48,15 @@ Use **pawn** to call a Pawn function from Lua:
 variant pawn(string fnName, ...)
 ```
 
-The functions have the same syntax: a string containing the name of the function, followed by the arguments to the function. *amx* takes care of any necessary argument and return value conversions: for example an .amx vehicle ID passed to **lua** will arrive in the Lua function as an MTA vehicle element, and vice versa (provided the correct prototype was registered for the Lua function).
+The functions have the same syntax: a string containing the name of the function, followed by the arguments to the function.
+*amx* takes care of any necessary argument and return value conversions: for example an .amx vehicle ID passed to **lua** will arrive in the Lua function as an MTA vehicle element, and vice versa (provided the correct prototype was registered for the Lua function).
 
 ### Passing arguments by reference
 
 It is possible to pass arguments by-reference from Pawn to Lua - however this is **not** possible in the opposite direction.
 
-To make an argument be passed by reference, modifications in both the Lua function's prototype and body are necessary. In the prototype, prepend the type letter with a `&`. In the function's code, write `_[argname]` instead of `argname` for reading and writing the argument (`argname` holds the memory address in the .amx of the argument).
+To make an argument be passed by reference, modifications in both the Lua function's prototype and body are necessary. In the prototype, prepend the type letter with a `&`.
+In the function's code, write `_[argname]` instead of `argname` for reading and writing the argument (`argname` holds the memory address in the .amx of the argument).
 
 ### Cross-language calling limitations
 
