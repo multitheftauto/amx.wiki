@@ -23,7 +23,7 @@ Compatibility is quite high:
 
 Apart from being compatible, *amx* also offers a number of extra features:
 
-- **New native scripting functions** (include [a\_amx.inc](../blob/develop/amx-test/pawno/include/a_amx.inc) to use them).
+- **New scripting functions** (include [a\_amx.inc](../blob/develop/amx-test/pawno/include/a_amx.inc) to use them).
 - In addition to these new native functions, gamemodes run in *amx* can also **call Lua functions**. Lua scripts can in turn call public Pawn functions.
 
   Using Lua not only gives you access to the wide range of MTA functions that offer a lot of functionality that SA-MP doesn't have, but also allows you to write code in a much more comfortable and efficient fashion than Pawn.
