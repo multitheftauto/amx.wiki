@@ -76,33 +76,37 @@ This example code demonstrates registering prototypes and calling other-language
 #include <a_samp>
 #include <a_amx>
 
-main() {
-    new prototypes[][] = {
+main()
+{
+    new prototypes[][] =
+    {
        "p:testfn", { "p", "f", "s" },
        ""
     };
     amxRegisterPawnPrototypes(prototypes);
 }
 
-public testfn(playerid, Float:f, str[]) {
+public testfn(playerid, Float:f, str[])
+{
     printf("pawn> testfn: %d %.1f %s", playerid, f, str);
     return playerid;
 }
 
-public OnGameModeInit() {
-    new vehicleid = CreateVehicle(415, 0.0, 0.0, 3.0, -90.0, 0, 1, 5000);
-    new vehicletype = 0;
+public OnGameModeInit()
+{
+    new vehicleid = CreateVehicle(415, 0.0, 0.0, 3.0, -90.0, 0, 1, 5000), vehicletype;
+
     // vehicletype is passed by reference
     new success = lua("getVehicleType", vehicleid, vehicletype, "Test text from Pawn");
-    if(success)
-        printf("pawn> Vehicle type: %d", vehicletype);
+    if(success) printf("pawn> Vehicle type: %d", vehicletype);
 
     SetGameModeText("Blank Script");
     AddPlayerClass(0, 1958.3783, 1343.1572, 15.3746, 269.1425, 0, 0, 0, 0, 0, 0);
     return 1;
 }
 
-public OnPlayerRequestClass(playerid, classid) {
+public OnPlayerRequestClass(playerid, classid)
+{
     SetPlayerPos(playerid, 1958.3783, 1343.1572, 15.3746);
     SetPlayerCameraPos(playerid, 1958.3783, 1343.1572, 15.3746);
     SetPlayerCameraLookAt(playerid, 1958.3783, 1343.1572, 15.3746);
@@ -127,9 +131,8 @@ end
 
 addEventHandler('onAMXStart', root,
     function()
-        -- Note that we are calling pawn() from the onAMXStart event instead of
-        -- in the main script body. Calling it from the main body would fail as
-        -- the Pawn functions have not yet been registered at that point.
+        -- Note that we are calling pawn() from the onAMXStart event instead of in the main script body.
+        -- Calling it from the main body would fail as the Pawn functions have not yet been registered at that point.
         local player = pawn('testfn', getRandomPlayer(), 0.8, 'Test string from Lua')
         if player then
             print('lua> ' .. getClientName(player))
