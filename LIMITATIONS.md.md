@@ -24,6 +24,3 @@ The following features are currently not implemented and will have no effect whe
   - TextDrawSetPreviewVehCol
 - **Camera target functions**
   - EnablePlayerCameraTarget
-- **Stunt bonus functionality**
-  - EnableStuntBonusForAll
-  - EnableStuntBonusForPlayer
