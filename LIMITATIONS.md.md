@@ -19,7 +19,7 @@ The following features are currently not implemented and will have no effect whe
 - **Object material and text**
   - SetObjectMaterial
   - SetObjectMaterialText
-- **TextDraw preview models**
+- **TextDraw preview and sprites**
   - TextDrawSetPreviewModel
   - TextDrawSetPreviewRot
   - TextDrawSetPreviewVehCol
